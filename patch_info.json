@@ -1,0 +1,9 @@
+{
+  "version": "v1.0",
+  "kind": "xdelta3 VCDIFF, no secondary compression; apply to the Steam original data.win",
+  "original_sha256": "4EC1F44B8EFA3018FA74185AED3A4A51649415C838B32C9FB751C6ADE985D55A",
+  "patched_sha256": "383FEBB5FD7A6B4DAA5B57B52AEAB868872CF115A5CE775FF7A70D2442DE19C3",
+  "vcdiff_sha256": "618BD219D557F21027DDC2A82E4683740E9C951BC150517A9A869E7E65337DE0",
+  "xdelta3decode_sha256": "67F84255BD009A65B1252784F8B3EBC72B5907766BC366C571E8B85FA7002A06",
+  "xdelta3decode_source": "https://github.com/jmacd/xdelta/releases/tag/v3.2.2 (xdelta3-3.2.2-windows-x86_64.zip), Apache License 2.0"
+}
